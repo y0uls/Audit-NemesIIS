@@ -1,0 +1,5 @@
+# Exécutable compilé
+*.exe
+
+# Rapports générés (noms de serveurs, IP, comptes)
+NemesIIS-audit-*/
